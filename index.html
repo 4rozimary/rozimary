@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nyansha Secondary School | Form I – IV (S3837)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="container nav-container">
+      <div class="logo">
+        <h1>NYANSHA SECONDARY SCHOOL</h1>
+        <span>Nyansha Ward, Kasulu TC, Kigoma • NECTA ID: S3837 • Form I – IV</span>
+      </div>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#academics">Academics</a></li>
+          <li><a href="#gallery">School Images</a></li>
+          <li><a href="#requirements">Requirements</a></li>
+          <li><a href="#cost">Website Cost</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-overlay">
+      <div class="container hero-content">
+        <h2>Welcome to Nyansha Secondary School</h2>
+        <p>A government O-Level secondary school (Form I – IV) located in Nyansha, Kasulu Town Council, Kigoma, committed to academic excellence and student discipline.</p>
+        <div class="hero-buttons">
+          <a href="#requirements" class="btn btn-primary">School Requirements</a>
+          <a href="#gallery" class="btn btn-secondary">View School Photos</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Nyansha Secondary School</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p><strong>Nyansha Secondary School (S3837)</strong> is a government-owned O-Level secondary school serving students from <strong>Form I to Form IV</strong> in Nyansha Ward, Kasulu TC, Kigoma Region.</p>
+          <p>With dedicated teachers and a growing student body, our school focuses on building strong foundations for the Certificate of Secondary Education Examination (CSEE) and preparing students for A-Level, colleges, and future careers.</p>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card">
+            <h3>Form I – IV</h3>
+            <p>O-Level Secondary</p>
+          </div>
+          <div class="stat-card">
+            <h3>S3837</h3>
+            <p>NECTA School ID</p>
+          </div>
+          <div class="stat-card">
+            <h3>92.6%</h3>
+            <p>2025 CSEE Pass Rate</p>
+          </div>
+          <div class="stat-card">
+            <h3>Kasulu TC</h3>
+            <p>Kigoma, Tanzania</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academics Section -->
+  <section id="academics" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Academic Programs (Form I – IV)</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h3>Core Subjects (Tanzania Curriculum)</h3>
+          <ul>
+            <li>Basic Mathematics</li>
+            <li>English Language &amp; Kiswahili</li>
+            <li>Biology &amp; Geography</li>
+            <li>History &amp; Civics</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Science &amp; Optional Subjects</h3>
+          <ul>
+            <li>Physics &amp; Chemistry</li>
+            <li>Bookkeeping &amp; Commerce</li>
+            <li>Information &amp; Computer Studies (ICS)</li>
+            <li>Religious Knowledge</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Recent CSEE Results</h3>
+          <ul>
+            <li><strong>2025:</strong> 92.6% Passed (122 Candidates)</li>
+            <li><strong>2024:</strong> 89.4% Passed</li>
+            <li><strong>2023:</strong> 97.2% Passed</li>
+            <li><strong>2025 GPA:</strong> 4.15 (Div I–IV)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- School Image Gallery (With Upload Preview) -->
+  <section id="gallery" class="section">
+    <div class="container">
+      <h2 class="section-title">School Images &amp; Campus Gallery</h2>
+      <p class="section-subtitle">Click <strong>Upload Photo</strong> on any card below to insert and preview real photos of Nyansha Secondary School.</p>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img id="preview1" src="https://placehold.co/600x400/0b3d2e/ffffff?text=Main+School+Gate" alt="Main School Gate">
+          <div class="gallery-caption">
+            <span>Main Administration / Gate</span>
+            <label class="upload-btn">
+              Upload Photo <input type="file" accept="image/*" onchange="previewImage(event, 'preview1')">
+            </label>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img id="preview2" src="https://placehold.co/600x400/145c44/ffffff?text=Form+I+-+IV+Classrooms" alt="Classrooms">
+          <div class="gallery-caption">
+            <span>Form I – IV Classrooms</span>
+            <label class="upload-btn">
+              Upload Photo <input type="file" accept="image/*" onchange="previewImage(event, 'preview2')">
+            </label>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img id="preview3" src="https://placehold.co/600x400/1e7a5a/ffffff?text=Science+Laboratory" alt="Science Lab">
+          <div class="gallery-caption">
+            <span>Science Laboratories</span>
+            <label class="upload-btn">
+              Upload Photo <input type="file" accept="image/*" onchange="previewImage(event, 'preview3')">
+            </label>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img id="preview4" src="https://placehold.co/600x400/2a9d73/ffffff?text=School+Library+%26+Compound" alt="School Compound">
+          <div class="gallery-caption">
+            <span>Library &amp; School Compound</span>
+            <label class="upload-btn">
+              Upload Photo <input type="file" accept="image/*" onchange="previewImage(event, 'preview4')">
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- School Requirements -->
+  <section id="requirements" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">School Requirements (Form I – IV)</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h3>Admission Documents</h3>
+          <ul>
+            <li>Copy of Birth Certificate</li>
+            <li>4 recent passport-size photographs</li>
+            <li>PSLE Result Slip (for Form I entry)</li>
+            <li>Transfer letter (for Form II – IV transfers)</li>
+            <li>Completed Medical Examination Form</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>School Uniforms</h3>
+          <ul>
+            <li>White short-sleeve shirt / blouse</li>
+            <li>Dark grey / navy blue trousers or pleated skirt (below knee)</li>
+            <li>Black leather shoes &amp; white socks</li>
+            <li>School sweater &amp; sports wear (track suit, T-shirt, canvas shoes)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Stationery &amp; Study Items</h3>
+          <ul>
+            <li>Ream of A4 photocopy paper</li>
+            <li>Exercise books (counter books for core subjects)</li>
+            <li>Mathematical set, ruler, pens &amp; pencils</li>
+            <li>School bag &amp; basic textbooks / dictionary</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Website Development Cost Section -->
+  <section id="cost" class="section">
+    <div class="container">
+      <h2 class="section-title">Website Development Cost Estimate (Tanzania)</h2>
+      <p class="section-subtitle">Estimated cost breakdown in TZS to design, build, and host the Nyansha Secondary School website.</p>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Item / Service</th>
+              <th>Description</th>
+              <th>Billing</th>
+              <th>Cost (TZS)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. Domain Name (.ac.tz / .co.tz)</strong></td>
+              <td>Official school web address registration</td>
+              <td>Annual</td>
+              <td>50,000</td>
+            </tr>
+            <tr>
+              <td><strong>2. Web Hosting &amp; SSL Certificate</strong></td>
+              <td>Secure hosting, storage, and HTTPS padlock</td>
+              <td>Annual</td>
+              <td>200,000</td>
+            </tr>
+            <tr>
+              <td><strong>3. Website Design &amp; Frontend</strong></td>
+              <td>Responsive HTML, CSS &amp; JS for phones and computers</td>
+              <td>One-time</td>
+              <td>350,000</td>
+            </tr>
+            <tr>
+              <td><strong>4. Content, Gallery &amp; Setup</strong></td>
+              <td>Adding Form I–IV pages, images, and requirements</td>
+              <td>One-time</td>
+              <td>150,000</td>
+            </tr>
+            <tr>
+              <td><strong>5. Support &amp; Updates</strong></td>
+              <td>Technical support and content updates (3 months)</td>
+              <td>Optional</td>
+              <td>100,000</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr class="total-row">
+              <td colspan="3"><strong>Base Total Estimate</strong></td>
+              <td><strong>850,000 TZS</strong></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <!-- Interactive Cost Calculator -->
+      <div class="calculator-box">
+        <h3>Optional Add-ons Calculator</h3>
+        <div class="addons-list">
+          <label><input type="checkbox" class="addon" value="400000"> Online Admission &amp; Application Form (+400,000 TZS)</label>
+          <label><input type="checkbox" class="addon" value="600000"> Student Results / Grades Portal (+600,000 TZS)</label>
+          <label><input type="checkbox" class="addon" value="150000"> School Photography Visit (+150,000 TZS)</label>
+        </div>
+        <div class="grand-total">
+          Estimated Grand Total: <span id="totalCost">850,000</span> TZS
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="contact-grid">
+        <div>
+          <h3>Nyansha Secondary School</h3>
+          <p><strong>Location:</strong> Nyansha Ward, Kasulu TC, Kigoma, Tanzania</p>
+          <p><strong>NECTA Code:</strong> S3837</p>
+          <p><strong>Phone:</strong> +255 700 000 000</p>
+          <p><strong>Email:</strong> info@nyanshasec.ac.tz</p>
+          <p><strong>Office Hours:</strong> Mon – Fri, 7:30 AM – 4:00 PM</p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <input type="text" id="senderName" placeholder="Your Full Name" required>
+          <input type="email" id="senderEmail" placeholder="Your Email Address" required>
+          <textarea id="senderMessage" rows="4" placeholder="Write your message or inquiry..." required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="formFeedback" class="feedback"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Nyansha Secondary School (S3837). All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
